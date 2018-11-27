@@ -3,7 +3,7 @@
 	Frecuencia: Frecuente
 	Criticalidad:Alta
 # 2.Administrar interacción de cada DiskNode
-Utilizada por:Administrador
+        Utilizada por:Administrador
 	Frecuencia:Frecuente
 	Criticalidad:Media
 # 3.Recibir Archivos XML para conección con el Controller Node y la dirección donde se guarda el archivo
