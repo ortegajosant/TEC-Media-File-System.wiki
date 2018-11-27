@@ -1,0 +1,1 @@
+Descomposición de cada user story en tareas.
