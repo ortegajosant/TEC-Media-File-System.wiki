@@ -1,0 +1,2 @@
+Se debe desarrollar una aplicación para manejar archivos, similar a una base datos noSQL, basado en RAID 5 y con arquitectura de discos compartidos, la aplicación debe permitirá recuperar información cuando se pierda una parte del archivo. 
+Este sistema de archivos se deberá implementar para guardar videos de aplicación prueba que podrá hacer la reproducción de los videos desde el sistema de archivos por medio de streaming. 
