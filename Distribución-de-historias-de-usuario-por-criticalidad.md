@@ -4,4 +4,4 @@ Distribución de historias de usuario por criticalidad
 ![secuencia](https://github.com/ortegajosant/TEC-Media-File-System/blob/master/img/secuencia.PNG)
 
 ### Criticalidad
-![Crit](         TEC-Media-File-System/img/criticalidad.PNG       )
+![crit](https://github.com/ortegajosant/TEC-Media-File-System/blob/master/img/criticalidad.PNG)
