@@ -9,5 +9,5 @@ Proyecto 3
 Estudiantes:
  - Jose Antonio Ortega González
  - Andrey Sibaja Garro
- - Sebastián Alba
- - Christian Alpizar
+ - Sebastián Alba Vives
+ - Christian Alpizar Monge
