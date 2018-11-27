@@ -1,8 +1,8 @@
-1.Almacenar datos del cliente o paridad
+# 1.Almacenar datos del cliente o paridad
 	Utilizada por: Administrador
 	Frecuencia: Frecuente
 	Criticalidad:Alta
-2.Administrar interacción de cada DiskNode
+# 2.Administrar interacción de cada DiskNode
 Utilizada por:Administrador
 	Frecuencia:Frecuente
 	Criticalidad:Media
